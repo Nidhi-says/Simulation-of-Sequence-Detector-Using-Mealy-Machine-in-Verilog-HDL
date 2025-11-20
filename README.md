@@ -92,7 +92,7 @@ S4: begin
                     next_state = S0;    
                 end
                 else
-                    next_state = S3;    
+                    next_state = S0;    
        end
 
 default:  next_state = S0;
